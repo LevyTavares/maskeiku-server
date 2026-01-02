@@ -1,0 +1,1 @@
+/workspaces/maskeiku-server/minecraft/run_crafty.sh
